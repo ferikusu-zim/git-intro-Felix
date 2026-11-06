@@ -12,3 +12,4 @@
   2. **Understand whatever git even means**
   3. **Understand how I can make use of this knowledge**
 
+![flamingo](https://tse1.mm.bing.net/th/id/OIP.dcI9QcJvOYJf8zCDczR-ggHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
