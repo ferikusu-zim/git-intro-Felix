@@ -22,3 +22,5 @@ wow this is locally available
 # online edition
 
 this is useful
+
+trying to provoke a merge conflict might not be easy
