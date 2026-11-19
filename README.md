@@ -23,4 +23,5 @@ wow this is locally available
 
 this is useful
 
-trying to provoke a merge conflict might not be easy
+
+trying to provoke a merge conflict by changing remote repository without fetching changes on local repo
