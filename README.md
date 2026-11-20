@@ -1,4 +1,4 @@
-# git-intro-Felix
+# git-intro-Felix !Merge Conflict verursachen!
 
 ## About Felix
 this shall provoke a merge conflict
