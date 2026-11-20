@@ -1,6 +1,7 @@
 # git-intro-Felix
 
 ## About Felix
+this shall provoke a merge conflict
 
 - *I study cognitive science at the University of Tübingen*
 - *I like reading, playing video games and watching anime*
