@@ -1,1 +1,1 @@
-data is stored here
+only cool data is stored here
