@@ -30,4 +30,6 @@ trying to provoke a merge conflict by changing remote repository without fetchin
 
 # persönliche Infos
 
-findet man [hier](about.md)
+di sind [hier](about.md) zufinden
+
+
