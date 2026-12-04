@@ -28,6 +28,8 @@ this is useful
 trying to provoke a merge conflict by changing remote repository without fetching changes on local repo
 - Hallo Beat war hier
 
-# persönliche Infos
+# personal information
 
-findet man [hier](about.md)
+they can be found [here](about.md)
+
+
